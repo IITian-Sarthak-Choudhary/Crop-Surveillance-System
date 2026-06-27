@@ -1,0 +1,48 @@
+CROP SURVEILLANCE SYSTEM — FIELD HEALTH REPORT
+=================================================================
+Image Analysed  : train_0.jpg
+Total Pixels Analysed : 102400
+Best Model Used : Random Forest
+=================================================================
+
+FIELD HEALTH SUMMARY:
+  Healthy Zones  (Class 0)  :  43.00%
+  Stressed Zones (Class 1)  :  32.00%
+  Barren/Soil    (Class 2)  :  25.00%
+
+=================================================================
+MODEL PERFORMANCE ON TRAINING DATA:
+
+  Model    : Random Forest
+  Accuracy : 99.54%
+  F1-Score : 99.68%  (macro)
+  5-Fold CV: 99.55% ± 0.37%
+  OOB Score: 99.47%
+
+  Model    : SVM (OvR Pegasos)
+  Accuracy : 87.67%
+  F1-Score : 83.01%  (macro)
+  5-Fold CV: 93.68% ± 1.34%
+
+  Model    : Voting Ensemble
+  Accuracy : 97.72%
+  F1-Score : 97.11%  (macro)
+  5-Fold CV: 99.55% ± 0.37%
+
+=================================================================
+Best Model : Random Forest
+=================================================================
+
+AGRONOMIC FEATURE REFERENCE:
+  Vegetation indices used (from RGB channels only):
+    ExG   = 2G - R - B               (Woebbecke, 1995)
+    VARI  = (G-R)/(G+R-B)            (Gitelson, 2002)
+    GLI   = (2G-R-B)/(2G+R+B)        (Louhaichi, 2001)
+    TGI   = G - 0.39R - 0.61B        (Hunt, 2011)
+    MGRVI = (G²-R²)/(G²+R²)          (Bendig, 2015)
+    NGRDI = (G-R)/(G+R)              (Tucker, 1979)
+    RGBVI = (G²-BR)/(G²+BR)          (Bendig, 2015)
+    ExR   = 1.4R - G                 (Meyer, 2008)
+
+NOTE: This report is for precision agriculture monitoring.
+      Consult an agronomist for field intervention decisions.

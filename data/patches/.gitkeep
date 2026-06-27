@@ -1,0 +1,4 @@
+This folder is populated automatically by:
+    python src/generate_patches.py
+Don't edit files here by hand -- patch filenames encode their source
+image and pixel position and are used for traceability in labels.csv.

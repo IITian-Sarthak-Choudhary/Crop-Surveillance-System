@@ -1,0 +1,39 @@
+CROP SURVEILLANCE SYSTEM — FIELD HEALTH REPORT
+=================================================================
+Image Analysed  : U1aZwnnUh7F9R6ba26CSgRXPE7jhu0AXiK9sMMP8WGis8JHTywEYNSEMWJnnKnJcNHoFE7CQeDKMU85KMOfTe_0svmn-MAAMqdYTiVgAglHpQLzEDtocwpo4Lq339fsh77veuKbQgn4esSY4AvB2zVyf_t_I5yUgg18CI_GT3oo.jpg
+Total Pixels Analysed : 1048576
+Best Model Used : Random Forest
+=================================================================
+
+FIELD HEALTH SUMMARY:
+  Healthy Zones  (Class 0)  :  85.06%
+  Stressed Zones (Class 1)  :  14.65%
+  Barren/Soil    (Class 2)  :   0.29%
+
+=================================================================
+PREDICTION CONFIDENCE:
+  Overall mean confidence   :  96.61%
+  Healthy   mean confidence :  97.42%
+  Stressed  mean confidence :  92.56%
+  Barren    mean confidence :  62.32%
+
+=================================================================
+MODEL PERFORMANCE ON TRAINING DATA:
+
+=================================================================
+Best Model : Random Forest
+=================================================================
+
+AGRONOMIC FEATURE REFERENCE:
+  Vegetation indices used (from RGB channels only):
+    ExG   = 2G - R - B               (Woebbecke, 1995)
+    VARI  = (G-R)/(G+R-B)            (Gitelson, 2002)
+    GLI   = (2G-R-B)/(2G+R+B)        (Louhaichi, 2001)
+    TGI   = G - 0.39R - 0.61B        (Hunt, 2011)
+    MGRVI = (G²-R²)/(G²+R²)          (Bendig, 2015)
+    NGRDI = (G-R)/(G+R)              (Tucker, 1979)
+    RGBVI = (G²-BR)/(G²+BR)          (Bendig, 2015)
+    ExR   = 1.4R - G                 (Meyer, 2008)
+
+NOTE: This report is for precision agriculture monitoring.
+      Consult an agronomist for field intervention decisions.

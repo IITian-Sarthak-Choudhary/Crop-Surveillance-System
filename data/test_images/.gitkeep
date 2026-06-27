@@ -1,0 +1,4 @@
+Drop unseen field images here (.jpg/.jpeg/.png) and run:
+    python src/analyse.py
+Each image gets its own subfolder under reports/ with a health map,
+distribution chart, vegetation-index heatmaps, and a text report.
